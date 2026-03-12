@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Menu</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html"> Inicio</a> |<a href="menu.html"> Menú</a>|
+        <a href="contacto.html">Contacto</a> |
+        <a href="https://cafearoma.com" target="_blank">Sitio Oficial</a>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h2>Formulario de Pedido</h2>
+        <p>
+          Completa tus datos y elige tu pedido. Los campos con * son
+          obligatorios
+        </p>
+      </section>
+
+      <br />
+      <fieldset>
+        <legend>Datos del cliente</legend>
+        <label for="Nombre"> Nombre completo * </label>
+        <br />
+
+        <input type="text" name="nombre" placeholder="Ej. Ana Peréz" required />
+        <br />
+        <br />
+        <br />
+        <label>Correo electrónico * </label>
+        <br />
+        <input
+          type="email"
+          name="correo"
+          placeholder="ana@correo.com"
+          required
+        />
+        <br />
+        <br />
+        <br />
+        <label>Telefono </label>
+        <br />
+        <input type="number" name="número" placeholder="Ej.:71234567" />
+        <br />
+        <br />
+        <br />
+        <label>Fecha de recogida</label>
+        <br />
+        <input type="date" name="Fecha" placeholder="date" />
+        <br />
+        <br />
+        <br />
+        <label>Hora de recogida</label>
+        <br />
+        <input type="time" name="Hora" placeholder="time" />
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>Destalle de pedido</legend>
+        <label>Bebida * </label>
+        <br />
+        <select name="Selecciona una bebida">
+          <option value="café">Café Americano</option>
+          <option value="Capuccino">Capuccino Especial</option>
+          <option value="Repostería">Latte con Vainilla</option>
+          <option value="Jugos">Frappé de Café</option>
+          <option value="Jugos">Limonada con Menta</option>
+        </select>
+        <br />
+        <br />
+        <label>Tamaño * </label>
+        <br />
+        <input type="radio" name="Pequeños" /><label>Pequeño</label>
+        <input type="radio" name="Mediano" /><label>Mediano</label>
+        <input type="radio" name="Grande" /><label>Grande</label>
+        <br />
+        <br />
+        <label> Cantidad * </label>
+        <br />
+        <input type="number" name="Cantidad" placeholder="number" />
+
+        <br />
+        <br />
+
+        <label> Extras</label>
+        <br />
+        <input type="checkbox" name="Leche Vegetal" /><label
+          >Leche Vegetal</label
+        >
+        <input type="checkbox" name="Extra shot" /><label>Extra shot</label>
+        <input type="checkbox" name="Sin azúcar" /><label>Sin azúcar</label>
+        <br />
+        <br />
+        <label>Indicaciones/Comentarios</label>
+        <br />
+        <textarea
+          name="Mensaje"
+          rows="5"
+          cols="30"
+          placeholder="Ej: Sin canela, entregar vaso termico"
+        >
+        </textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Entrega</legend>
+
+        <input type="radio" name="Retiro en tienda" /><label
+          >Retiro en tienda</label
+        >
+        <input type="radio" name="Entrega a domicilio" /><label
+          >Entrega a domicilio</label
+        >
+        <br />
+        <br />
+        <label>Dirección (si es domicilio)</label>
+        <br />
+        <input
+          type="text"
+          name="Calle, número, referencia"
+          placeholder="Calle, número, referencia"
+          required
+        />
+      </fieldset>
+      <br />
+      <button type="submit">Enviar</button>
+      <button type="reset">Limpiar</button>
+    </main>
+  </body>
+</html>
